@@ -20,16 +20,14 @@ order: 4
 
 ## `me`
 
-I am an **Electrical Engineering student at the University of British Columbia** interested in **machine learning, literature, music, and a lot of other things**.
+I am an Electrical Engineering student at the University of British Columbia interested in machine learning, literature, music, and a lot of other things. Currently Capstone project has been my focus. The goal of my capstone project is to build a flight data recording pallet that is portable.
 
-My work has taken me across several fields:
+My (academic / non-academic) work has taken me across several fields:
 
-- building **5.8 GHz radio-frequency systems** for small-drone detection;
-- deploying **medical-imaging models** used across hospitals in Nigeria;
-- studying neural-network optimisation as a **numerical ODE problem**;
-- and building my own tiny **protein language model**.
-
-> I like solving problems.
+- building 5.8 GHz radio-frequency systems for small-drone detection;
+- deploying medical-imaging models used across hospitals in Nigeria;
+- studying neural-network optimisation as a numerical ODE problem;
+- and building my own protein language model.
 
 ---
 
@@ -37,85 +35,122 @@ My work has taken me across several fields:
 
 Some of my favourite things to talk about:
 
-- music, instruments, and music production;
 - books, especially science fiction and mystery novels;
+- music, instruments, and music production;
 - computer chips and transistor design: MOSFETs, FinFETs, and GAAFETs;
+- all technical and non-technical aspects of AI
 
 ---
 
+
 ## Selected Work
 
-<table>
-<tr>
-<td width="50%" valign="top" markdown="1">
+<style>
+.selected-work-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  width: 100%;
+  margin: 1.5rem 0;
+}
 
-###  [nano-PLM](https://github.com/bluepeach1121/nano-PLM)
+.work-card {
+  min-width: 0;
+  padding: 1.25rem;
+  border: 1px solid var(--main-border-color, #ddd);
+  border-radius: 8px;
+  box-sizing: border-box;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
 
-A small protein masked-language-model project built to explore \
-the complete training pipeline: residue tokenisation, sequence batching, \
-bidirectional attention, and modern optimisation.
+.work-card h3 {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  font-size: 1.15rem;
+  line-height: 1.4;
+}
+
+.work-card p {
+  margin-bottom: 0.75rem;
+  line-height: 1.6;
+}
+
+.work-card p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .selected-work-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+</style>
+
+<div class="selected-work-grid">
+
+<div class="work-card" markdown="1">
+
+### [nano-PLM](https://github.com/bluepeach1121/nano-PLM)
+
+A small protein masked-language-model project built to explore the complete training pipeline: residue tokenisation, sequence batching, bidirectional attention, and modern optimisation.
 
 **Ideas:** PyTorch, protein sequences, Transformers, RoPE, and Muon.
 
-</td>
-<td width="50%" valign="top" markdown="1">
+</div>
 
-###  [Runge–Kutta Optimisers](https://github.com/bluepeach1121/runge-kutta-optimizers-mnist)
+<div class="work-card" markdown="1">
 
-An experimental comparison of AdamW, Muon + AdamW, and preconditioned RK4 on MNIST, \
-viewing neural-network training through gradient flow and numerical integration.
+### [Runge–Kutta Optimisers](https://github.com/bluepeach1121/runge-kutta-optimizers-mnist)
 
-**Finding:** Higher-order integration alone does not guarantee better optimisation;  
-the batch regime matters considerably.
+An experimental comparison of AdamW, Muon + AdamW, and preconditioned RK4 on MNIST, viewing neural-network training through gradient flow and numerical integration.
 
-</td>
-</tr>
+**Finding:** Higher-order integration alone does not guarantee better optimisation; the batch regime matters considerably.
 
-<tr>
-<td width="50%" valign="top" markdown="1">
+</div>
 
-###  [Flow Matching](https://github.com/bluepeach1121/flowmatching)
+<div class="work-card" markdown="1">
 
-A compact implementation for understanding how a learned vector field can transport samples \
-from a simple distribution towards a target distribution.
+### [Flow Matching](https://github.com/bluepeach1121/flowmatching)
+
+A compact implementation for understanding how a learned vector field can transport samples from a simple distribution towards a target distribution.
 
 **Focus:** Learning by implementing, visualising, and testing the underlying dynamics.
 
-</td>
-<td width="50%" valign="top" markdown="1">
+</div>
 
-###  [SRFBN-S ×4 Super-Resolution](https://github.com/bluepeach1121/SRFBN-S-x4)
+<div class="work-card" markdown="1">
 
-An implementation of a feedback network for ×4 image super-resolution, \
-trained on DIV2K and evaluated on Urban100.
+### [SRFBN-S ×4 Super-Resolution](https://github.com/bluepeach1121/SRFBN-S-x4)
+
+An implementation of a feedback network for ×4 image super-resolution, trained on DIV2K and evaluated on Urban100.
 
 **Lesson:** Always inspect AI-generated code carefully.
 
-</td>
-</tr>
+</div>
 
-<tr>
-<td width="50%" valign="top" markdown="1">
+<div class="work-card" markdown="1">
 
-###  [ESOL Graph Neural Network](https://github.com/bluepeach1121/ESOL_GNN)
+### [ESOL Graph Neural Network](https://github.com/bluepeach1121/ESOL_GNN)
 
 An overfitted graph neural network for predicting molecular solubility from atomic structure.
 
 **Ideas:** Molecular graphs, message passing, and learned representations.
 
-</td>
-<td width="50%" valign="top" markdown="1">
+</div>
 
-###  Okanagan Rover Craft Club
+<div class="work-card" markdown="1">
 
-Currently working on machine-learning development and version control  
-for a student rover team preparing for the Canadian International Rover Challenge.
+### Okanagan Rover Craft Club
+
+Worked on machine-learning development and version control for a student rover team preparing for the Canadian International Rover Challenge.
 
 **Systems:** ROS 2, cameras, NVIDIA Jetson, and robotics.
 
-</td>
-</tr>
-</table>
+</div>
+
+</div>
+
 
 ---
 
@@ -143,7 +178,7 @@ I also work with spectrum analysers, directional and omnidirectional antennas, R
 
 ## Writing
 
-**→ [Read my essays and technical notes on my homepage](https://bluepeach1121.github.io/)**
+**[Read my essays and technical notes on my homepage](https://bluepeach1121.github.io/)**
 
 ---
 
@@ -151,7 +186,7 @@ I also work with spectrum analysers, directional and omnidirectional antennas, R
 
 You will probably find me:
 
-- reading a book;
+- reading a book, currently reading Robert A. Caro's Master of The Senate;
 - playing guitar or bass;
 - listening to music;
 
