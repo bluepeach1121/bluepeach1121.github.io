@@ -18,16 +18,27 @@ order: 4
 
 ---
 
-## `me`
+## `About me`
 
-I am an Electrical Engineering student at the University of British Columbia interested in machine learning, literature, music, and a lot of other things. Currently Capstone project has been my focus. The goal of my capstone project is to build a flight data recording pallet that is portable.
 
-My (academic / non-academic) work has taken me across several fields:
+## About Me
 
-- building 5.8 GHz radio-frequency systems for small-drone detection;
-- deploying medical-imaging models used across hospitals in Nigeria;
-- studying neural-network optimisation as a numerical ODE problem;
-- and building my own protein language model.
+I am an Electrical Engineering student at the University of British Columbia. I chose engineering because of its versatility and the opportunities it provides to solve problems across different disciplines.
+
+Throughout my academic journey, I have become increasingly interested in understanding why systems work rather than simply knowing how to use them. This curiosity has drawn me towards machine learning, mathematics, electronics, and the fundamental principles connecting these fields.
+
+I am particularly interested in the practical applications of artificial intelligence. I believe AI will have a significant impact on the world, and I want to contribute to the development of systems that address real engineering and societal problems.
+
+My academic and professional experiences have taken me across several fields:
+
+- Developing low cost radio frequency scanning systems using HackRF and other software defined radios.
+- Deploying medical imaging models used across hospitals in Nigeria.
+- Studying neural network optimisation as a numerical ODE problem.
+- Developing my own protein language model.
+
+My current engineering capstone project involves developing a portable flight data recording system, with my individual responsibilities focusing on electromagnetic compatibility and enclosure design.
+
+You can read more about my work on the [Capstone page](/capstone/).
 
 ## Beyond the Code
 
