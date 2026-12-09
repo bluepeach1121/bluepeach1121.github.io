@@ -38,51 +38,79 @@ The system is intended to:
 
 ## Design Process
 
-The project began with identifying stakeholder needs, researching existing flight data acquisition systems, and understanding the constraints associated with portable electronic equipment in aviation environments.
+### Problem Definition and Background Research
 
-Our team explored three early project directions:
+The project began with understanding the operational requirements of a portable flight data recording system. Unlike conventional electronics projects, developing equipment intended for use in an aircraft introduces additional considerations relating to electromagnetic interference, equipment restraint, material flammability, and operational safety.
 
-- A minimum viable logger focused on simplicity and reliability
-- A compliance driven system focused on safety and operational considerations
-- A fuller capability system with additional sensing functionality
+I contributed to the initial regulatory research, investigating aviation standards and their implications for the proposed system. This helped establish the constraints within which our engineering decisions would be made.
 
-Following discussions with the client, the team adopted a minimum viable product approach that prioritizes core functionality before introducing additional features.
+### Concept Development
 
-The conceptual design process involved evaluating competing requirements across multiple subsystems, including sensing, power, data storage, electrical architecture, enclosure design, and mounting. Rather than maximizing every performance metric, the team considered the balance between reliability, accuracy, cost, development effort, and operational safety.
+Our team initially explored three project directions:
+
+- A minimum viable logger focused on simplicity and reliability.
+- A compliance driven system focused on safety and operational considerations.
+- A more comprehensive system incorporating additional sensing capabilities.
+
+Following discussions with our industry partner, the team adopted a minimum viable product approach. This allows us to prioritise essential functionality, reduce integration complexity, and dedicate more time to verification before introducing additional features.
+
+### Design Evolution
+
+The project has progressed from broad functional requirements towards more specific subsystem decisions. Throughout this process, our team has evaluated alternatives based on accuracy, reliability, cost, manufacturability, and operational safety.
+
+Rather than treating each subsystem independently, we have had to consider how individual decisions affect the overall system.
 
 ![Project timeline](/assets/img/capstone/project-timeline.png){: width="550" }
-*Figure 2. Project timeline showing the evolution of the capstone from initiation and research to planned design refinement and validation.*
+*Figure 2. Progression of the project from initial research and problem definition to conceptual design, with prototype development and validation planned for the following term.*
+
 
 ## My Contributions
 
-My primary responsibility within the team is the enclosure design and radio frequency shielding subsystem.
+### Background in Radio Frequency Engineering
 
-I investigated how electromagnetic interference could affect the system and how the enclosure design could reduce emissions and improve protection. My work focused on:
+Before beginning this project, I had gained experience with radio frequency systems during a research co-op, where I worked with HackRF and other software defined radios to develop a low cost RF scanning system.
 
-- Electromagnetic interference and RF shielding
-- Conductive enclosure materials
-- Shielding effectiveness and electrical continuity
-- Aviation related electromagnetic compatibility considerations
-- Potential verification and testing methods
+While my previous experience primarily involved detecting and analysing radio frequency signals, this project required me to approach RF engineering from a different perspective: understanding how electronic equipment generates electromagnetic interference and how an enclosure can help mitigate it.
 
-## Enclosure Material Selection
+### Electromagnetic Compatibility and Regulatory Research
 
-I evaluated three potential enclosure construction approaches:
+My primary responsibility within the team is enclosure design and radio frequency shielding.
 
-- Conductively coated plastic
-- CNC machined aluminium
-- Assembled aluminium panels
+Electronic components such as microcontrollers, digital communication interfaces, and voltage regulators can generate unintended electromagnetic emissions. In an aviation environment, these emissions must be considered alongside the potential effects of external interference on the recording system itself.
 
-This comparison showed that enclosure design is not simply a material selection problem. Fabrication methods, electrical continuity, mechanical reliability, and integration with other subsystems must also be considered.
+I investigated shielding materials, electrical continuity, enclosure construction, and aviation standards relevant to electromagnetic compatibility.
+
+Aviation standards have been among the most significant constraints on the design. The enclosure must be considered not only as a means of protecting the electronics, but also as part of a system intended to operate safely within an aircraft.
+
+### Enclosure Material Selection
+
+Our initial design direction favoured a CNC machined aluminium enclosure because of its mechanical strength, durability, and conductive properties.
+
+However, the design process required us to consider whether these advantages justified the additional fabrication cost and weight. I evaluated three potential enclosure construction approaches:
+
+- Plastic with a conductive copper coating.
+- CNC machined aluminium.
+- Assembled aluminium panels.
 
 ![Material comparison](/assets/img/capstone/material-comparison.png)
-*Figure 3. Qualitative comparison of three enclosure construction approaches based on cost, weight, shielding behaviour, fabrication, and design concerns.*
+*Figure 3. Qualitative assessment of the enclosure alternatives, illustrating the trade-offs between cost, weight, shielding properties, and fabrication. The comparison represents preliminary engineering judgement rather than experimentally verified performance.*
 
-## Engineering Challenges
+The current design direction is towards a plastic enclosure with a conductive copper coating. This approach offers the potential for lower fabrication costs, reduced weight, and easier modification during prototype development.
 
-One of the main challenges is balancing shielding effectiveness with weight, cost, manufacturability, and accessibility.
+However, it introduces challenges relating to coating durability, electrical continuity, and material suitability. The proposed approach therefore remains subject to further evaluation and experimental verification.
 
-A conductive enclosure can provide electromagnetic protection, but its effectiveness also depends on the design of seams, openings, and electrical connections. These considerations informed the evaluation of potential enclosure designs and the development of verification criteria.
+### Engineering Challenges
+
+One of the most significant challenges has been balancing the practical benefits of different enclosure materials against the constraints imposed by the aviation environment.
+
+A conductive material alone does not guarantee effective electromagnetic shielding. Discontinuities at seams, openings, and enclosure joints can reduce shielding effectiveness.
+
+For the proposed coated plastic enclosure, maintaining the continuity and durability of the conductive layer will be important.
+
+The intended verification approach involves comparing electromagnetic emissions from shielded and unshielded electronics using appropriate RF measurement equipment. This will allow us to assess the effectiveness of the enclosure rather than relying solely on its theoretical material properties.
+
+This process has highlighted the importance of distinguishing between a promising design concept and a design whose performance has been demonstrated experimentally.
+
 
 ## Testing and Validation
 
