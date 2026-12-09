@@ -29,8 +29,6 @@ My (academic / non-academic) work has taken me across several fields:
 - studying neural-network optimisation as a numerical ODE problem;
 - and building my own protein language model.
 
----
-
 ## Beyond the Code
 
 Some of my favourite things to talk about:
